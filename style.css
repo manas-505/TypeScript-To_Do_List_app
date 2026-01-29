@@ -1,0 +1,13 @@
+body {
+  font-family: Arial;
+  margin: 40px;
+}
+
+button {
+  margin-left: 5px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
